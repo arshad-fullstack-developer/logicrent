@@ -1,0 +1,47 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://injazrent.ae/sitemap.xml
+
+# Crawl-delay for better server performance
+Crawl-delay: 1
+
+# Disallow admin and private areas
+Disallow: /adminpage/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /pages/admin/
+
+# Allow important pages
+Allow: /car-rental-musaffah
+Allow: /car-rental-abu-dhabi
+Allow: /car-rental-dubai
+Allow: /car-rental-khalifa-city
+Allow: /car-rental-yas-island
+Allow: /car-rental-shabiya-9
+Allow: /car-rental-shabiya-10
+Allow: /car-rental-shabiya-11
+Allow: /car-rental-zayed-airport
+Allow: /monthly-car-rental
+Allow: /luxury-car-rental
+Allow: /no-deposit-car-rental
+Allow: /cheapest-car-rental
+
+# Allow user-facing pages
+Allow: /user/
+Allow: /pages/
+
+# Block duplicate content
+Disallow: /*?*
+Disallow: /*&*
+
+# Block unnecessary files
+Disallow: *.pdf
+Disallow: *.doc
+Disallow: *.docx
+Disallow: *.xls
+Disallow: *.xlsx
+Disallow: *.ppt
+Disallow: *.pptx
